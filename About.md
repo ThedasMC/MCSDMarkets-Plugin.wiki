@@ -13,4 +13,4 @@ Since every server can impact the global prices there any many safeguards in pla
 * Real player verification
 * Bot detection
 * Maximum price change percentage
-* Math to prevent inventory manipulation and price manipulation
+* Math to prevent inventory and price manipulation
