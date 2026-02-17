@@ -8,7 +8,5 @@
   * mcsd.check
 * /Markets view - View items that are eligible to buy & sell
   * mcsd.view
-* /Markets contract create <Material> [Quantity] - Create a contract of the material and quantity (all if not specified) which you can sell
-  * mcsd.contract.create
-* /Markets contract withdraw <Material> [Quantity] - Pull items out of a contract item in your inventory to add to your inventory
+* /Markets contract withdraw
   * mcsd.contract.withdraw
