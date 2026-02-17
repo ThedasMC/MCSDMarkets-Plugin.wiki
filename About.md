@@ -8,7 +8,7 @@ Prices are based on supply and demand of specific items. I am able to add and re
 The biggest feature of this plugin is that everyone running this plugin can affect other servers! Prices are global across all servers. You can think of it as a global market similar to the real economy. How is this possible? I have a server that the plugin connects to, so whenever a player buys or sells an item, my server is keeping track.
 
 ### Safeguards
-Since every server can impact the global prices there any many safeguards in place to prevent abuse and manipulation of the pricing and inventory. Some of the safeguards in place include:
+Since every server can impact the global prices, there any many safeguards in place to prevent abuse and manipulation of the pricing and inventory. Some of the safeguards in place include:
 * Item re-pricing thresholds to prevent 1 player from determining the price change
 * Real player verification
 * Bot detection
